@@ -149,7 +149,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             </button>
           )}
           <div className="text-[11px] text-slate-400">
-            Powered by Gemini 2.5 Flash • Local-only state
+            Powered by Gemini 3.5 Flash-Lite • Local-only state
           </div>
         </div>
       </aside>
