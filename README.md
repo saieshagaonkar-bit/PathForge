@@ -122,7 +122,7 @@ src/
 
 ## Demo
 
-- **Live app:** <your-vercel-link>
+- **Live app:** https://pathforge-blush-phi.vercel.app
 - **Quick start:** open the app and click **Try with sample resume**.
 
 ---
@@ -138,4 +138,4 @@ src/
 
 ## Author
 
-Built solo by **<Saiesha Gaonkar>** for **<SVC BUILDATHON 2026>**.
+Built solo by **Saiesha Gaonkar** for **SVC Buildathon 2026**.
