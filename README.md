@@ -119,21 +119,6 @@ src/
 
 ---
 
-## Screenshots
-
-| Resume Analyzer | Career Matches |
-|---|---|
-| ![Resume Analyzer](./docs/screenshots/resume-analyzer.png) | ![Career Matches](./docs/screenshots/career-matches.png) |
-
-| Learning Path | Mock Interview |
-|---|---|
-| ![Learning Path](./docs/screenshots/learning-path.png) | ![Mock Interview](./docs/screenshots/mock-interview.png) |
-
-| Readiness Dashboard |
-|---|
-| ![Readiness Dashboard](./docs/screenshots/dashboard.png) |
-
----
 
 ## Demo
 
