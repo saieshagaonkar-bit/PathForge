@@ -14,8 +14,6 @@ PathForge turns a student's resume into a personalized career roadmap and tracks
 
 `Resume Upload -> Skill Profile -> Career Match + Skill Gaps -> Learning Path -> Mock Interview -> Updated Readiness Score`
 
-> 👉 **Try it now:** open the [live app](https://pathforge-blush-phi.vercel.app) and click **Try with sample resume**.
-
 ---
 
 ## ✨ Features
@@ -147,7 +145,7 @@ Browser (React) ──► Next.js API Route ──► Gemini API
 ## 🌐 Demo
 
 - **Live app:** https://pathforge-blush-phi.vercel.app
-- **Quick start:** open the app and click **Try with sample resume**.
+- **Quick start:** Open the app and click **Try with sample resume**.
 
 ---
 
